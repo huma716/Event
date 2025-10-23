@@ -1,0 +1,453 @@
+*{
+   margin: 0px;
+   padding-top: 0px;
+   border: border-box;
+}
+
+.navbar{
+    width: 100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    
+
+}
+
+.nav-logo{
+    height: 60px;
+    width: 50px;
+}
+
+.logo{
+    background-image: url(img/logo1.jpg);
+    background-size: cover;
+    height: 75px;
+    width: 80px;
+    position: absolute;
+    top: 1%;
+    left: 3%;
+}
+.logo h2{
+    position: absolute;
+    top:35% ;
+    left: 100%;
+    font-family: sans-serif;
+    font-size: 50px;
+    color: black;
+
+}
+
+.navbar ul{
+     list-style: none;
+     gap: 50px;
+     display: flex;
+    
+}
+
+.navbar ul li{
+    position: relative;
+    top: 30%;
+    font-family: sans-serif;
+    color: black;
+}
+
+/* hero-content */
+
+.hero{
+    font-family: sans-serif;
+}
+
+.hero h1{
+    font-size: 70px;
+    position: absolute;
+    top: 30%;
+    left: 3%;
+}
+
+.hero p{
+    font-size: small ;
+    position: absolute;
+    top: 65%;
+    left: 6%;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+
+}
+
+.hero button{
+    background-color: rgb(226, 197, 90);
+    color: white;
+    position: absolute;
+    top: 73%;
+    left: 8%;
+    border-radius: 5px;
+    border-color: white;
+    padding: 10px;
+
+}
+
+.hero .img1{
+    width: 500px;
+    position: absolute;
+    top: 20%;
+    left: 50%;
+}
+
+.hero .img2{
+    width: 200px;
+    position:absolute;
+    top: 10%;
+    left: 75%;
+}
+
+/* hero2 */
+
+.hero2{
+    font-family: sans-serif;
+}
+
+.hero2 h2{
+    /* font-size: ; */
+    position: absolute;
+    top: 85%;
+    left: 8%;
+}
+
+.hero2 p{
+    font-size: small;
+    font-weight: lighter;
+    position: absolute;
+    top: 90%;
+    left: 8%;
+}
+
+.hero2 h4{
+     position: absolute;
+     top: 88%;
+     left:75% ;
+        
+}
+
+.hero2 h6{
+    position: absolute;
+    top: 91%;
+    left: 75%;
+}
+
+.hero2 img{
+    width: 80px;
+    position: absolute;
+    top: 86%;
+     left:68% ;
+}
+
+
+/* icon */
+
+.icon1 h2{
+    font-size: 30px;
+    font-family: sans-serif;
+    position: absolute;
+    top: 130%;
+    left: 5%;
+}
+
+.icon1 .icon2 .icon3 .icon4{
+    font-family: sans-serif;
+}
+
+.icon1 h3{
+    font-size: 30px;
+    font-family: sans-serif;
+    position: absolute;
+    top: 130%;
+    left: 5%;
+}
+
+.icon1 i{
+    font-size: 30px;
+    color: rgb(192, 133, 17);
+}
+
+
+
+#schedule{
+    position: absolute;
+    top: 140%;
+    left: 5%;
+    font-size: 30px;
+    color: rgb(192, 133, 17);
+}
+
+.icon1 .sch{
+    font-family: sans-serif;
+    font-size: x-large;
+    font-weight: 15px;
+    position: absolute;
+    top: 140%;
+    left: 9%;
+}
+
+.icon1 p{
+    position: absolute;
+    top: 145%;
+    left: 9%;
+}
+
+.icon2 #speaker{
+    position: absolute;
+    top: 156%;
+    left: 5%;
+    font-size: 30px;
+    color: rgb(192, 133, 17);
+}
+
+.icon2 h3{
+    font-family: sans-serif;
+    font-size: x-large;
+    font-weight: 15px;
+    position: absolute;
+    top: 156%;
+    left: 9%;
+}
+
+.icon2 p{
+     position: absolute;
+    top: 161%;
+    left: 9%;
+}
+
+.icon3 #workshop{
+    position: absolute;
+    top: 174%;
+    left: 5%;
+    font-size: 30px;
+    color: rgb(192, 133, 17);
+}
+
+.icon3 h3{
+    font-family: sans-serif;
+    font-size: x-large;
+    font-weight: 15px;
+    position: absolute;
+    top: 174%;
+    left: 9%;
+}
+
+.icon3 p{
+     position: absolute;
+    top: 179%;
+    left: 9%;
+}
+
+.icon4 #prizes{
+    position: absolute;
+    top: 191%;
+    left: 5%;
+    font-size: 30px;
+    color: rgb(192, 133, 17);
+}
+
+.icon4 h3{
+    font-family: sans-serif;
+    font-size: x-large;
+    font-weight: 15px;
+    position: absolute;
+    top: 191%;
+    left: 9%;
+}
+
+.icon4 p{
+     position: absolute;
+    top: 196%;
+    left: 9%;
+}
+
+.pics .spk{
+    width: 500px;
+    position: absolute;
+    top: 113%;
+    left: 40%;
+}
+
+.pics .papper{
+    width: 250px;
+    position: absolute;
+    top: 160%;
+    left: 56%;
+}
+
+
+
+
+
+@media(max-width: 700px){
+    .hero h1{
+        font-size: xx-large;
+        position: absolute;
+        top: 20%;
+    }
+
+    .hero p{
+        position: absolute;
+        top: 36%;
+        left: 3%;
+    }
+
+    .hero button{
+        position: absolute;
+        top: 44%;
+    }
+
+    .hero .img1{
+        width: 260px;
+    }
+
+    .hero .img2{
+        width: 100px;
+        position: absolute;
+        left: 80%;
+    }
+
+    .hero2 h2{
+        position: absolute;
+        top: 55%;
+        left: 3%;
+    }
+
+    .hero2 p{
+        position: absolute;
+        top: 61%;
+        left: 3%;
+    }
+
+    .hero2 img{
+        width: 50px;
+        position: absolute;
+        top: 60%;
+    }
+
+    .hero2 h4{
+        font-size: small;
+        position: absolute;
+        top: 61%;
+        left:78%;
+
+    }
+
+    .hero2 h6{
+        position: absolute;
+        top: 64%;
+         left:78%;
+    }
+
+    .icon1 h2{ font-size: x-large;
+        position: absolute;
+         top: 80%;
+         left: 3%;
+    }
+
+    #schedule{
+
+        font-size: x-large;
+        position: absolute;
+        top: 87%;
+        left: 3%;
+
+    }
+
+    .icon1 .sch{
+        font-size: medium;
+        position: absolute;
+        top: 88%;
+    }
+
+    .icon1 .p1{
+        font-size: small;
+        position: absolute;
+        top: 92%;
+    }
+
+
+    .icon2 #speaker{
+
+        font-size: x-large;
+        position: absolute;
+        top: 98%;
+        left: 3%;
+
+    }
+
+    .icon2 h3{
+        font-size: medium;
+        position: absolute;
+        top: 98%;
+    }
+
+    .icon2 p{
+        font-size: small;
+        position: absolute;
+        top: 103%;
+    }
+
+    .icon3 #workshop{
+
+        font-size: x-large;
+        position: absolute;
+        top: 110%;
+        left: 3%;
+
+    }
+
+    .icon3 h3{
+        font-size: medium;
+        position: absolute;
+        top: 110%;
+    }
+
+    .icon3 p{
+        font-size: small;
+        position: absolute;
+        top: 114%;
+    }
+
+     .icon4 #prizes{
+
+        font-size: x-large;
+        position: absolute;
+        top: 120%;
+        left: 3%;
+
+    }
+
+    .icon4 h3{
+        font-size: medium;
+        position: absolute;
+        top: 120%;
+    }
+
+    .icon4 p{
+        font-size: small;
+        position: absolute;
+        top: 124%;
+    }
+
+    .pics .spk{
+
+        width: 220px;
+        position: absolute;
+        top: 70%;
+        left: 50%;
+    }
+
+    .pics .papper{
+        width: 100px;
+        position: absolute;
+        top: 92%;
+        left: 64%;
+    }
+   
+}
+
